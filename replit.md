@@ -1,6 +1,6 @@
 # Overview
 
-This project is a full-stack web application for Netora Investment (Pvt) Ltd, an education technology startup based in Zimbabwe. The application serves as a marketing website for ScholarMate, their flagship digital learning platform designed for secondary and advanced level students in Africa. The project demonstrates modern web development practices with a React-based frontend showcasing the company's mission to democratize quality education across underserved regions through innovative digital solutions.
+This project is a full-stack web application for Netora Investment (Pvt) Ltd, an education technology startup based in Zimbabwe. The application serves as a marketing website for ScholarMate, their flagship digital learning platform designed for secondary and advanced level students in Africa. The project features modern web development practices with a React-based frontend showcasing the company's mission to democratize quality education across underserved regions through innovative digital solutions.
 
 # User Preferences
 
@@ -52,4 +52,4 @@ The project includes foundational structures for user authentication with:
 - **State Management**: TanStack Query for server state management
 - **Build Tools**: Vite for development and production builds with ESBuild for server bundling
 - **Development**: TypeScript for type safety, tsx for development server execution
-- **Deployment**: Configured for Replit hosting with custom error handling and runtime overlays
+- **Deployment**: Configured for modern web hosting with custom error handling and runtime features
