@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import netoraLogo from '@assets/netora-logo_1755001753090.jpg';
 
 declare global {
   interface Window {
@@ -71,8 +72,12 @@ export default function HeroSection() {
       <div className="relative z-10 text-center px-6 max-w-6xl mx-auto">
         {/* Animated logo container */}
         <div className="mb-8 opacity-100 animate-fade-in-up">
-          <div className="w-32 h-32 mx-auto bg-white/10 rounded-3xl flex items-center justify-center backdrop-blur-lg border border-white/20 animate-pulse-slow">
-            <i className="fas fa-graduation-cap text-5xl text-white"></i>
+          <div className="w-48 h-32 mx-auto bg-white/10 rounded-3xl flex items-center justify-center backdrop-blur-lg border border-white/20 animate-pulse-slow p-4">
+            <img 
+              src={netoraLogo} 
+              alt="Netora Logo" 
+              className="h-full w-auto max-w-full object-contain"
+            />
           </div>
         </div>
         

@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import netoraLogo from '@assets/netora-logo_1755001753090.jpg';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -30,10 +31,11 @@ export default function Header() {
       <nav className="px-6 py-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white font-black text-lg">
-              N
-            </div>
-            <span className="text-2xl font-black text-white">Netora</span>
+            <img 
+              src={netoraLogo} 
+              alt="Netora Logo" 
+              className="h-12 w-auto"
+            />
           </div>
           
           <div className="hidden md:flex items-center space-x-8">

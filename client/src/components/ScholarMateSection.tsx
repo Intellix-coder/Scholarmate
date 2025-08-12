@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import scholarmateLogo from '@assets/scholarmate-logo_1755001753092.jpg';
 
 export default function ScholarMateSection() {
   useEffect(() => {
@@ -42,11 +43,12 @@ export default function ScholarMateSection() {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           {/* ScholarMate Logo */}
-          <div className="w-32 h-32 mx-auto bg-white/10 rounded-3xl flex items-center justify-center backdrop-blur-lg border border-white/20 mb-8">
-            <div className="text-center">
-              <i className="fas fa-graduation-cap text-4xl text-white mb-2"></i>
-              <div className="text-white font-bold text-sm">ScholarMate</div>
-            </div>
+          <div className="w-48 h-32 mx-auto bg-white/10 rounded-3xl flex items-center justify-center backdrop-blur-lg border border-white/20 mb-8 p-4">
+            <img 
+              src={scholarmateLogo} 
+              alt="ScholarMate Logo" 
+              className="h-full w-auto max-w-full object-contain"
+            />
           </div>
           
           <h2 className="text-5xl md:text-6xl font-black text-white mb-6">Introducing ScholarMate</h2>

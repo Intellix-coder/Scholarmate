@@ -1,3 +1,5 @@
+import netoraLogo from '@assets/netora-logo_1755001753090.jpg';
+
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -13,10 +15,11 @@ export default function Footer() {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center text-white font-black">
-                N
-              </div>
-              <span className="text-2xl font-black">Netora</span>
+              <img 
+                src={netoraLogo} 
+                alt="Netora Logo" 
+                className="h-10 w-auto"
+              />
             </div>
             <p className="text-white/70 leading-relaxed">
               Transforming education across Africa through innovative digital solutions.
