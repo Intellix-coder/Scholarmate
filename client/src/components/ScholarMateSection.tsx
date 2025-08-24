@@ -54,7 +54,7 @@ export default function ScholarMateSection() {
           <h2 className="text-5xl md:text-6xl font-black text-white mb-6">Introducing ScholarMate</h2>
           <div className="w-24 h-1 bg-white/50 mx-auto rounded-full mb-8"></div>
           <p className="text-xl text-white/90 max-w-4xl mx-auto leading-relaxed">
-            Our revolutionary mobile-first Learning Experience Platform designed specifically for O and A level students. ScholarMate combines offline access, AI-powered learning, and peer collaboration to make education engaging, accessible, and effective for all learners.
+            Netora's flagship EdTech platform, built to meet the learning needs of secondary and advanced-level students across Africa. It delivers curriculum-aligned lessons, interactive quizzes, and a powerful offline AI tutor—all designed for mobile-first access. Through gamification, discussion forums, and multilingual support, ScholarMate ensures every learner can study anytime, anywhere—whether connected or offline.
           </p>
         </div>
         
@@ -93,6 +93,42 @@ export default function ScholarMateSection() {
                 <div>
                   <h3 className="text-2xl font-bold text-white mb-3">Gamified Experience</h3>
                   <p className="text-white/80 leading-relaxed">Earn points, unlock achievements, and compete on leaderboards while mastering your subjects.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-chart-line text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-white mb-3">Progress Tracking & Analytics</h3>
+                  <p className="text-white/80 leading-relaxed">Advanced learning analytics to track performance, identify knowledge gaps, and personalize learning paths for optimal academic growth.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-map-marked-alt text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-white mb-3">Local Contextualisation</h3>
+                  <p className="text-white/80 leading-relaxed">Content adapted for African contexts with local examples, case studies, and culturally relevant learning materials that resonate with students.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-video text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-white mb-3">Multimedia Learning Methods</h3>
+                  <p className="text-white/80 leading-relaxed">Rich learning experiences through videos, interactive simulations, audio content, and visual aids that cater to different learning styles.</p>
                 </div>
               </div>
             </div>

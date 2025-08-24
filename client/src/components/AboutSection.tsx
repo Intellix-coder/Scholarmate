@@ -8,30 +8,48 @@ export default function AboutSection() {
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6">
+          <div className="space-y-8">
             <p className="text-lg text-gray-700 leading-relaxed">
               <span className="font-semibold text-primary">Netora Investment (Pvt) Ltd</span> is an education technology startup based in Zimbabwe, transforming learning for secondary and advanced level students through digital innovation.
             </p>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              Our vision is to provide smart, scalable, and locally relevant digital learning platforms to underserved regions, bridging the educational gap across Africa.
-            </p>
             
-            {/* Mission Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-              <div className="bg-white p-6 rounded-2xl custom-shadow hover-lift transition-all duration-300">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center mb-4">
-                  <i className="fas fa-lightbulb text-white text-xl"></i>
+            {/* Vision Section */}
+            <div className="bg-white p-8 rounded-2xl custom-shadow hover-lift transition-all duration-300">
+              <div className="flex items-start space-x-4 mb-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-eye text-white text-xl"></i>
                 </div>
-                <h3 className="font-bold text-xl mb-2 text-gray-900">Innovation First</h3>
-                <p className="text-gray-600">Cutting-edge technology solutions tailored for African education systems.</p>
+                <h3 className="font-bold text-2xl text-gray-900">Our Vision</h3>
               </div>
-              <div className="bg-white p-6 rounded-2xl custom-shadow hover-lift transition-all duration-300">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center mb-4">
-                  <i className="fas fa-users text-white text-xl"></i>
+              <p className="text-gray-700 leading-relaxed text-lg">
+                To bridge the digital divide by providing accessible, innovative, and locally relevant education solutions that empower learners across Africa.
+              </p>
+            </div>
+            
+            {/* Mission Section */}
+            <div className="bg-white p-8 rounded-2xl custom-shadow hover-lift transition-all duration-300">
+              <div className="flex items-start space-x-4 mb-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-rocket text-white text-xl"></i>
                 </div>
-                <h3 className="font-bold text-xl mb-2 text-gray-900">Community Impact</h3>
-                <p className="text-gray-600">Empowering students and educators across underserved communities.</p>
+                <h3 className="font-bold text-2xl text-gray-900">Our Mission</h3>
               </div>
+              <p className="text-gray-700 leading-relaxed text-lg">
+                At Netora, we aim to transform education through smart, scalable, and context-driven technology—enabling every student, regardless of background, to thrive in the digital age.
+              </p>
+            </div>
+            
+            {/* Relationship Section */}
+            <div className="bg-gradient-to-br from-primary/5 to-secondary/5 p-8 rounded-2xl border border-primary/10">
+              <div className="flex items-start space-x-4 mb-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
+                  <i className="fas fa-link text-white text-xl"></i>
+                </div>
+                <h3 className="font-bold text-2xl text-primary">Netora & ScholarMate</h3>
+              </div>
+              <p className="text-gray-700 leading-relaxed text-lg">
+                ScholarMate represents the embodiment of Netora's vision and mission. As our flagship EdTech platform, it demonstrates our commitment to creating accessible, innovative education solutions that are specifically designed for African students and their unique learning environments.
+              </p>
             </div>
           </div>
           
