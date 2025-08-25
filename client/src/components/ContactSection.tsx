@@ -120,7 +120,7 @@ export default function ContactSection() {
               <i className="fas fa-map-marker-alt text-white text-2xl"></i>
             </div>
             <h3 className="font-bold text-xl text-gray-900 mb-2">Visit Us</h3>
-            <p className="text-gray-600">Harare, Zimbabwe</p>
+            <p className="text-gray-600">Mutare, Zimbabwe</p>
           </div>
           <div className="text-center">
             <div className="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mx-auto mb-4">

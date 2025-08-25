@@ -197,7 +197,7 @@ export default function ScholarMateSection() {
           <div className="flex items-center justify-center space-x-8 text-white/70">
             <div className="flex items-center">
               <i className="fas fa-map-marker-alt mr-2"></i>
-              <span>123 Learning Street, Harare, Zimbabwe</span>
+              <span>123 Learning Street, Mutare, Zimbabwe</span>
             </div>
             <div className="flex items-center">
               <i className="fas fa-phone mr-2"></i>
