@@ -197,11 +197,11 @@ export default function ScholarMateSection() {
           <div className="flex items-center justify-center space-x-8 text-white/70">
             <div className="flex items-center">
               <i className="fas fa-map-marker-alt mr-2"></i>
-              <span>123 Learning Street, Mutare, Zimbabwe</span>
+              <span>Mutare, Zimbabwe</span>
             </div>
             <div className="flex items-center">
               <i className="fas fa-phone mr-2"></i>
-              <span>+263 700 123 458</span>
+              <span>+263 780 512 203</span>
             </div>
           </div>
         </div>

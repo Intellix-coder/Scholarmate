@@ -65,12 +65,15 @@ export default function ContactSection() {
             </div>
             
             <div>
+              <label htmlFor="role" className="sr-only">Role</label>
               <select 
+                id="role"
                 name="role"
                 required 
                 value={formData.role}
                 onChange={handleChange}
                 className="w-full px-6 py-4 rounded-2xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300 text-gray-900 font-medium"
+                aria-label="Role"
               >
                 <option value="">I am a...</option>
                 <option value="student">Student</option>
@@ -113,7 +116,7 @@ export default function ContactSection() {
               <i className="fas fa-envelope text-white text-2xl"></i>
             </div>
             <h3 className="font-bold text-xl text-gray-900 mb-2">Email Us</h3>
-            <p className="text-gray-600">hello@netora.co.zw</p>
+            <p className="text-gray-600">zwnetora@gmail.com</p>
           </div>
           <div className="text-center">
             <div className="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mx-auto mb-4">
