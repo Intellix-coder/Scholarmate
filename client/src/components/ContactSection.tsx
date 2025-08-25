@@ -127,7 +127,7 @@ export default function ContactSection() {
               <i className="fas fa-phone text-white text-2xl"></i>
             </div>
             <h3 className="font-bold text-xl text-gray-900 mb-2">Call Us</h3>
-            <p className="text-gray-600">+263 XXX XXXX</p>
+            <p className="text-gray-600">+263 700 123 458</p>
           </div>
         </div>
       </div>

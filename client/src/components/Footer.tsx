@@ -22,7 +22,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-white/70 leading-relaxed">
-              Transforming education across Africa through innovative digital solutions.
+              Transforming education across Africa through innovative digital solutions that empower students to reach their full potential.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-all duration-300">

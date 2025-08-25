@@ -51,146 +51,159 @@ export default function ScholarMateSection() {
             />
           </div>
           
-          <h2 className="text-5xl md:text-6xl font-black text-white mb-6">Introducing ScholarMate</h2>
+          <h2 className="text-5xl md:text-6xl font-black text-white mb-6">Revolutionizing Learning in Africa</h2>
           <div className="w-24 h-1 bg-white/50 mx-auto rounded-full mb-8"></div>
           <p className="text-xl text-white/90 max-w-4xl mx-auto leading-relaxed">
-            Netora's flagship EdTech platform, built to meet the learning needs of secondary and advanced-level students across Africa. It delivers curriculum-aligned lessons, interactive quizzes, and a powerful offline AI tutor—all designed for mobile-first access. Through gamification, discussion forums, and multilingual support, ScholarMate ensures every learner can study anytime, anywhere—whether connected or offline.
+            Access engaging lessons, quizzes, notes, and AI tutoring anytime, anywhere. ScholarMate delivers comprehensive O and A level education through innovative mobile-first technology designed specifically for African students.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          {/* Product Features */}
-          <div className="space-y-8">
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-book-open text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Comprehensive Curriculum</h3>
-                  <p className="text-white/80 leading-relaxed">Complete O and A level syllabi aligned with ZIMSEC, Cambridge, and other African examination boards.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-users text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Peer Learning Network</h3>
-                  <p className="text-white/80 leading-relaxed">Connect with fellow students, form study groups, and collaborate on projects with advanced social learning features.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-trophy text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Gamified Experience</h3>
-                  <p className="text-white/80 leading-relaxed">Earn points, unlock achievements, and compete on leaderboards while mastering your subjects.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-chart-line text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Progress Tracking & Analytics</h3>
-                  <p className="text-white/80 leading-relaxed">Advanced learning analytics to track performance, identify knowledge gaps, and personalize learning paths for optimal academic growth.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-map-marked-alt text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Local Contextualisation</h3>
-                  <p className="text-white/80 leading-relaxed">Content adapted for African contexts with local examples, case studies, and culturally relevant learning materials that resonate with students.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="glass-effect p-8 rounded-3xl hover-lift transition-all duration-300">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <i className="fas fa-video text-white text-xl"></i>
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold text-white mb-3">Multimedia Learning Methods</h3>
-                  <p className="text-white/80 leading-relaxed">Rich learning experiences through videos, interactive simulations, audio content, and visual aids that cater to different learning styles.</p>
-                </div>
+        {/* Hero Content */}
+        <div className="mb-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="text-left">
+            <h3 className="text-2xl text-white/90 mb-4">Access engaging lessons, quizzes, notes, and AI tutoring</h3>
+            <p className="text-white/80 text-lg mb-8">Study anytime, anywhere with our comprehensive mobile-first platform designed specifically for African students.</p>
+            <button className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-105">
+              Get Started
+            </button>
+          </div>
+          <div className="relative">
+            <div className="w-full h-80 bg-gradient-to-br from-white/10 to-primary/20 rounded-3xl flex items-center justify-center backdrop-blur-lg border border-white/20">
+              <div className="text-center">
+                <img 
+                  src={scholarmateLogo} 
+                  alt="ScholarMate Logo" 
+                  className="h-24 w-auto mx-auto mb-4 drop-shadow-lg"
+                />
+                <p className="text-white/90 text-lg font-medium">Empowering African Students</p>
+                <p className="text-white/70 text-sm mt-2">Mobile-First Learning Platform</p>
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Core Features Grid */}
+        <div className="mb-20">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="w-20 h-20 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                <i className="fas fa-graduation-cap text-primary text-2xl"></i>
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Curriculum-Aligned Lessons</h3>
+              <p className="text-white/80">Manage topics easily</p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-20 h-20 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                <i className="fas fa-robot text-primary text-2xl"></i>
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Offline AI Tutor: Sophie</h3>
+              <p className="text-white/80">Interactive learning support</p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-20 h-20 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                <i className="fas fa-trophy text-primary text-2xl"></i>
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Gamification & Collaboration</h3>
+              <p className="text-white/80">Track your progress</p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-20 h-20 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                <i className="fas fa-comments text-primary text-2xl"></i>
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Discussion Forums</h3>
+              <p className="text-white/80">Learn together</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Detailed Features Section */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+          {/* Feature List */}
+          <div className="space-y-8">
+            <div className="glass-effect p-6 rounded-2xl hover-lift transition-all duration-300">
+              <h3 className="text-xl font-bold text-white mb-3">Complete O & A Level Coverage</h3>
+              <p className="text-white/80 leading-relaxed">Full syllabi aligned with ZIMSEC, Cambridge, and African examination boards with interactive content designed for mobile learning.</p>
+            </div>
+            
+            <div className="glass-effect p-6 rounded-2xl hover-lift transition-all duration-300">
+              <h3 className="text-xl font-bold text-white mb-3">Smart Analytics</h3>
+              <p className="text-white/80 leading-relaxed">Track learning progress, identify knowledge gaps, and receive personalized recommendations to improve academic performance.</p>
+            </div>
+            
+            <div className="glass-effect p-6 rounded-2xl hover-lift transition-all duration-300">
+              <h3 className="text-xl font-bold text-white mb-3">Local Context</h3>
+              <p className="text-white/80 leading-relaxed">Content featuring African examples, case studies, and culturally relevant materials that connect with students' everyday experiences.</p>
+            </div>
+            
+            <div className="glass-effect p-6 rounded-2xl hover-lift transition-all duration-300">
+              <h3 className="text-xl font-bold text-white mb-3">Multimedia Content</h3>
+              <p className="text-white/80 leading-relaxed">Videos, simulations, audio lessons, and interactive visuals that accommodate different learning preferences and styles.</p>
+            </div>
+          </div>
           
-          {/* Product Mockup */}
-          <div className="relative">
-            <div className="w-full max-w-md mx-auto">
-              <div className="relative">
-                <div className="w-80 h-96 bg-white/10 rounded-3xl mx-auto backdrop-blur-lg border border-white/20 p-4">
-                  <div className="w-full h-full bg-gradient-to-b from-white to-light-bg rounded-2xl p-6 relative overflow-hidden">
-                    {/* App interface mockup */}
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="text-primary font-bold text-lg">ScholarMate</div>
-                      <div className="w-8 h-8 bg-primary rounded-full"></div>
-                    </div>
-                    
-                    <div className="space-y-4">
-                      <div className="h-12 bg-primary/10 rounded-xl flex items-center px-4">
-                        <div className="w-6 h-6 bg-primary/30 rounded mr-3"></div>
-                        <div className="text-sm text-gray-700">Mathematics Chapter 5</div>
-                      </div>
-                      <div className="h-12 bg-secondary/10 rounded-xl flex items-center px-4">
-                        <div className="w-6 h-6 bg-secondary/30 rounded mr-3"></div>
-                        <div className="text-sm text-gray-700">Physics - Mechanics</div>
-                      </div>
-                      <div className="h-12 bg-accent/30 rounded-xl flex items-center px-4">
-                        <div className="w-6 h-6 bg-accent/60 rounded mr-3"></div>
-                        <div className="text-sm text-gray-700">Chemistry Lab Report</div>
-                      </div>
-                    </div>
-                    
-                    <div className="absolute bottom-4 left-4 right-4">
-                      <div className="h-12 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center">
-                        <div className="text-white font-medium">Ask Sophie AI</div>
-                      </div>
-                    </div>
-                  </div>
+          {/* Student Success Stories */}
+          <div className="space-y-8">
+            <div className="glass-effect p-6 rounded-2xl">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-primary/30 rounded-full flex items-center justify-center flex-shrink-0">
+                  <span className="text-white font-bold text-lg">T</span>
                 </div>
-                
-                {/* Floating UI elements */}
-                <div className="absolute -top-4 -right-4 w-16 h-16 glass-effect rounded-2xl flex items-center justify-center animate-float">
-                  <i className="fas fa-star text-yellow-400 text-2xl"></i>
+                <div>
+                  <p className="text-white/90 leading-relaxed mb-2">"The platform has transformed the way I study. I love the interactive lessons and quizzes!"</p>
+                  <p className="text-white/70 text-sm">Tadiwa M., A-Level Student</p>
                 </div>
-                <div className="absolute -bottom-4 -left-4 w-16 h-16 glass-effect rounded-2xl flex items-center justify-center animate-float" style={{ animationDelay: '-3s' }}>
-                  <i className="fas fa-heart text-red-400 text-2xl"></i>
+              </div>
+            </div>
+            
+            <div className="glass-effect p-6 rounded-2xl">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-secondary/30 rounded-full flex items-center justify-center flex-shrink-0">
+                  <span className="text-white font-bold text-lg">S</span>
+                </div>
+                <div>
+                  <p className="text-white/90 leading-relaxed mb-2">"Sophie, the AI tutor, is incredibly helpful. I get instant answers to my questions."</p>
+                  <p className="text-white/70 text-sm">Sarah K., O-Level Student</p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="glass-effect p-6 rounded-2xl">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 bg-accent/50 rounded-full flex items-center justify-center flex-shrink-0">
+                  <span className="text-white font-bold text-lg">M</span>
+                </div>
+                <div>
+                  <p className="text-white/90 leading-relaxed mb-2">"The discussion forums are a great way to connect with other students and share ideas."</p>
+                  <p className="text-white/70 text-sm">Michael R., A-Level Student</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
         
-        {/* CTA Section */}
-        <div className="text-center mt-16">
+        {/* Join the Learning Revolution */}
+        <div className="text-center mt-20">
+          <h3 className="text-4xl font-bold text-white mb-8">Join the Learning Revolution</h3>
           <button 
             onClick={() => scrollToSection('contact')}
-            className="group bg-white text-primary px-12 py-4 rounded-full font-bold text-xl hover:bg-white/90 transition-all duration-300 hover:scale-105 custom-shadow inline-flex items-center"
+            className="group bg-white text-primary px-12 py-4 rounded-full font-bold text-xl hover:bg-white/90 transition-all duration-300 hover:scale-105 custom-shadow inline-flex items-center mb-4"
           >
-            <span className="mr-3">Get Early Access</span>
-            <i className="fas fa-rocket group-hover:translate-x-1 group-hover:scale-110 transition-all duration-300"></i>
+            <span className="mr-3">Get Started</span>
+            <i className="fas fa-arrow-right group-hover:translate-x-1 group-hover:scale-110 transition-all duration-300"></i>
           </button>
-          <p className="text-white/70 mt-4">Join thousands of students already signed up</p>
+          <div className="flex items-center justify-center space-x-8 text-white/70">
+            <div className="flex items-center">
+              <i className="fas fa-map-marker-alt mr-2"></i>
+              <span>123 Learning Street, Harare, Zimbabwe</span>
+            </div>
+            <div className="flex items-center">
+              <i className="fas fa-phone mr-2"></i>
+              <span>+263 700 123 458</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
